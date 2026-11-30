@@ -1,21 +1,21 @@
 {
   "prices": {
     "159625": {
-      "close": 1.189,
-      "date": "2026-11-27",
+      "close": 1.186,
+      "date": "2026-11-30",
       "source": "eastmoney"
     },
     "518880": {
-      "close": 7.441,
-      "date": "2026-11-27",
+      "close": 7.442,
+      "date": "2026-11-30",
       "source": "eastmoney"
     },
     "588000": {
-      "close": 1.447,
-      "date": "2026-11-27",
+      "close": 1.499,
+      "date": "2026-11-30",
       "source": "eastmoney"
     }
   },
-  "trading_date": "2026-11-27",
-  "updated_at": "2026-11-28 01:32:39 +0800"
+  "trading_date": "2026-11-30",
+  "updated_at": "2026-12-01 04:23:35 +0800"
 }
