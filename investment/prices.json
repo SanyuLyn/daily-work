@@ -1,21 +1,21 @@
 {
   "prices": {
     "159625": {
-      "close": 1.182,
-      "date": "2026-12-16",
-      "source": "eastmoney"
+      "close": 1.18,
+      "date": "2026-12-17",
+      "source": "tencent"
     },
     "518880": {
-      "close": 7.56,
-      "date": "2026-12-16",
-      "source": "eastmoney"
+      "close": 7.546,
+      "date": "2026-12-17",
+      "source": "tencent"
     },
     "588000": {
-      "close": 1.425,
-      "date": "2026-12-16",
-      "source": "eastmoney"
+      "close": 1.419,
+      "date": "2026-12-17",
+      "source": "tencent"
     }
   },
-  "trading_date": "2026-12-16",
-  "updated_at": "2026-12-16 11:00:53 +0800"
+  "trading_date": "2026-12-17",
+  "updated_at": "2026-12-17 02:08:52 +0800"
 }
